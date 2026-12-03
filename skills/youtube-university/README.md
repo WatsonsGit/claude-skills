@@ -1,6 +1,6 @@
-# YouTube University
+<p align="center"><img src="../../assets/skills/youtube-university.png" alt="YouTube University: Turn any YouTube tutorial into a plan you can actually follow." width="100%"></p>
 
-**Turn any YouTube tutorial into a plan you can actually follow.**
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/youtube-university.zip"><b>Download YouTube University (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
 
 ## What it does
 - Reads the real transcript of the video, so the plan matches what the creator said.

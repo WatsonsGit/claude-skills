@@ -1,6 +1,6 @@
-# The Council
+<p align="center"><img src="../../assets/skills/council.png" alt="The Council: Six tough advisors attack your idea, then one judge tells you go, reshape or kill." width="100%"></p>
 
-**Six tough advisors attack your idea, then one judge tells you go, reshape or kill.**
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/council.zip"><b>Download The Council (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
 
 ## What it does
 - Pressure-tests a side business, app idea or course before you spend time and money.

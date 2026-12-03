@@ -42,6 +42,18 @@ NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 problems = []
 
+# Saves in a public repo must be signed with GitHub's private stand-in address,
+# never a personal inbox, because every save's author email is public.
+import subprocess
+try:
+    email = subprocess.run(["git", "-C", str(ROOT), "config", "user.email"],
+                           capture_output=True, text=True).stdout.strip()
+    if email and not email.endswith("@users.noreply.github.com"):
+        problems.append("git user.email for this repo is a real inbox. Run: "
+                        "git config user.email <id>+<username>@users.noreply.github.com")
+except FileNotFoundError:
+    pass
+
 
 def check_frontmatter(path: pathlib.Path, text: str):
     if not text.startswith("---\n"):

@@ -1,6 +1,6 @@
-# Simplicity Deep Research
+<p align="center"><img src="../../assets/skills/simplicity-deep-research.png" alt="Simplicity Deep Research: Ask one big question. Get a sourced, double-checked report instead of a quick guess." width="100%"></p>
 
-**Ask one big question. Get a sourced, double-checked report instead of a quick guess.**
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/simplicity-deep-research.zip"><b>Download Simplicity Deep Research (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
 
 ## What it does
 - Breaks your question into parts and searches each one several ways, in several rounds.

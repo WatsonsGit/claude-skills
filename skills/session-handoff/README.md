@@ -1,6 +1,6 @@
-# Session Handoff
+<p align="center"><img src="../../assets/skills/session-handoff.png" alt="Session Handoff: Close a long chat without losing anything, then pick it up in a fresh one." width="100%"></p>
 
-**Close a long chat without losing anything, then pick it up in a fresh one.**
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/session-handoff.zip"><b>Download Session Handoff (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
 
 ## What it does
 - Writes one complete handoff: what you decided, your exact words on decisions, every question and whether it got an answer, and what failed.
