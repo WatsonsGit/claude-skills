@@ -1,0 +1,12 @@
+{
+  "simplicity-deep-research": "Deep research with sources. Breaks a question into parts, searches many sites, reads full pages, cross-checks claims and writes a cited answer. Use when asked to research a topic.",
+  "youtube-university": "Turns a YouTube video into your personal action plan: gets the transcript, pulls out every tool and step, finds free options, interviews you, then writes the gameplan.",
+  "simplify": "Re-explains the last answer in plain English with one real-world analogy, or turns on plain mode so every reply stays simple. Use for simplify, ELI5, I'm lost, or plain mode on.",
+  "simplicity-step-by-step": "Writes foolproof step-by-step directions: one action per step, what you will see, what success and failure look like. Use for walk me through, step by step, or how do I set up X.",
+  "council": "Six tough advisors stress-test your idea before you spend time or money, then give one clear verdict. Runs only when you say council, as in convene the council.",
+  "session-handoff": "Writes a complete handoff at the end of a long chat so a fresh chat picks up with nothing lost: decisions, open questions, files and next steps. Use for session handoff.",
+  "should-i-buy-it": "Helps you decide whether to buy something: asks your needs and budget, compares options with sourced current prices, and gives a clear buy, skip or wait verdict.",
+  "visual-explainer": "Turns any idea, framework or process into a beautiful one-page visual or infographic built on a real-world analogy. Use for explain this visually or make an infographic.",
+  "speed-doctor": "Finds why a Mac or Windows computer is slow and fixes it safely: checks memory, finds runaway apps, and asks before closing anything. Use for my computer is slow or freezing.",
+  "fresh-brand": "Designs a fresh brand for any business: researches the industry, then shows a brand board with colors, fonts, a motif and sample designs before building anything."
+}
