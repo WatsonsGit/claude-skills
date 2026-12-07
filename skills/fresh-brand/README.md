@@ -1,6 +1,6 @@
 <p align="center"><img src="../../assets/skills/fresh-brand.png" alt="Fresh Brand: Get a researched brand board for your business in one page: colors, fonts, a signature look and a sample homepage." width="100%"></p>
 
-<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/fresh-brand.zip"><b>Download Fresh Brand (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/fresh-brand.zip"><b>Download Fresh Brand (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All skills</a></p>
 
 ## What it does
 - Studies the best brands in your industry and tells you what to borrow and what to skip, with sources.

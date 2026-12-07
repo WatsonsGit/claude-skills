@@ -1,6 +1,6 @@
 <p align="center"><img src="../../assets/skills/simplicity-step-by-step.png" alt="Simplicity Step-by-Step: Directions you can follow without getting lost, one tiny action at a time." width="100%"></p>
 
-<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/simplicity-step-by-step.zip"><b>Download Simplicity Step-by-Step (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/simplicity-step-by-step.zip"><b>Download Simplicity Step-by-Step (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All skills</a></p>
 
 ## What it does
 - Breaks any task into small steps with one action each.

@@ -1,6 +1,6 @@
 <p align="center"><img src="../../assets/skills/simplify.png" alt="Simplify: Turns any confusing answer into plain English, once or for the whole chat." width="100%"></p>
 
-<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/simplify.zip"><b>Download Simplify (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/simplify.zip"><b>Download Simplify (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All skills</a></p>
 
 ## What it does
 - Re-explains the last answer in plain words with one everyday analogy.

@@ -87,7 +87,11 @@ def check_frontmatter(path: pathlib.Path, text: str):
         problems.append(f"{path}: SKILL.md is {lines} lines (keep under 500)")
 
 
-for f in sorted(ROOT.rglob("*")):
+# Check exactly what would ship: tracked files plus new files git does not ignore.
+_listed = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--cached", "--others", "--exclude-standard"],
+                         capture_output=True, text=True).stdout.split("\n")
+SHIP = [ROOT / l for l in _listed if l.strip()] or sorted(ROOT.rglob("*"))
+for f in sorted(SHIP):
     if not f.is_file() or ".git" in f.parts or "dist" in f.parts or f.suffix in {".zip", ".png", ".jpg"}:
         continue
     if f.name in ("check-public.py", "private-words.txt"):

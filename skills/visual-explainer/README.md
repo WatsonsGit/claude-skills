@@ -1,6 +1,6 @@
 <p align="center"><img src="../../assets/skills/visual-explainer.png" alt="Visual Explainer: Turn any hard idea into one clean picture that people get in three seconds." width="100%"></p>
 
-<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/visual-explainer.zip"><b>Download Visual Explainer (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/visual-explainer.zip"><b>Download Visual Explainer (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All skills</a></p>
 
 ## What it does
 - Finds one real-world analogy (a kitchen, an airport, a relay race) and maps your idea onto it.

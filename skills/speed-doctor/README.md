@@ -1,6 +1,6 @@
 <p align="center"><img src="../../assets/skills/speed-doctor.png" alt="Speed Doctor: Find out why your Mac or Windows PC is slow, and fix it safely, one yes at a time." width="100%"></p>
 
-<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/speed-doctor.zip"><b>Download Speed Doctor (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/speed-doctor.zip"><b>Download Speed Doctor (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All skills</a></p>
 
 ## What it does
 - Finds what is eating your memory, space or processing power, and explains each item in plain words.

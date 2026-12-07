@@ -1,6 +1,6 @@
 <p align="center"><img src="../../assets/skills/should-i-buy-it.png" alt="Should I Buy It?: Get a clear buy, skip or wait answer before you spend your money." width="100%"></p>
 
-<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/should-i-buy-it.zip"><b>Download Should I Buy It? (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All ten skills</a></p>
+<p align="center"><a href="https://github.com/WatsonsGit/claude-skills/releases/latest/download/should-i-buy-it.zip"><b>Download Should I Buy It? (free)</b></a> &nbsp;·&nbsp; <a href="../../INSTALL.md">2-minute install guide</a> &nbsp;·&nbsp; <a href="../../README.md">All skills</a></p>
 
 ## What it does
 - Asks you two or three quick questions first: what you own now, your budget, and what you will use it for.

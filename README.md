@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.png" alt="Free Claude Skills by Watson Saintsulne" width="100%"></p>
 
-<p align="center"><b>Ten skills that make Claude better at real work: research, learning, decisions, plain English and design.</b></p>
+<p align="center"><b>Free skills that make Claude better at real work: research, learning, decisions, plain English and design.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/price-free-AD5038" alt="Free">
@@ -78,7 +78,7 @@ Every skill here is plain written instructions you can read before you install. 
 
 ## Who made these
 
-I'm Watson Saintsulne. I help everyday people get more out of Claude every day. I've spent more than 760 hours working in Claude and built five apps with it, and these ten skills do the jobs I lean on most. I give them away because a good tool should reach the people who need it.
+I'm Watson Saintsulne. I help everyday people get more out of Claude every day. I've spent more than 760 hours working in Claude and built five apps with it, and these skills do the jobs I lean on most. I give them away because a good tool should reach the people who need it.
 
 ## Want more?
 
